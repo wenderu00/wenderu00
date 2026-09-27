@@ -63,4 +63,4 @@ Um revisor de quadros confere folhas de contato e aponta problemas até não sob
 ---
 
 **Aberto a vagas de engenharia de IA / agentes.**
-📫 [marcio.wendell.contact@gmail.com](mailto:marcio.wendell.contact@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/marcio-wendell/) · 📫 [marcio.wendell.contact@gmail.com](mailto:marcio.wendell.contact@gmail.com)
