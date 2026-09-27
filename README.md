@@ -1,37 +1,66 @@
-## Olá, eu sou o Márcio 👋
+## Olá, sou o Márcio 👋
 
-Desenvolvedor **backend**, estudante de Sistemas de Informação no CIn/UFPE, em Recife.
-Busco vagas de **backend ou fullstack**. Gosto de domínio bem modelado, de testes que dão
-confiança para mudar o código e de ferramentas que automatizam o trabalho repetitivo,
-inclusive com agentes de IA.
+Construo **agentes de IA que automatizam o ciclo de software**: do requisito ao teste,
+da interface à auditoria do código. Cada projeto abaixo é um pipeline de subagentes do
+Claude Code que confere o próprio trabalho antes de entregar, com schema, auditor e evidência.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+Estudo Sistemas de Informação no CIn/UFPE, em Recife.
 
-### Backend
+```mermaid
+flowchart LR
+  R["📝 Requisito<br/>requisitos-pipeline"] --> T["🧪 Teste<br/>bdd-e2e-tester"]
+  R --> U["🖥️ Interface<br/>padrao-digital-pe"]
+  T --> A["🔍 Auditoria<br/>mwdx"]
+  U --> A
+```
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**mwdx**](https://github.com/wenderu00/mwdx) | Audita dezenas de repositórios com subagentes do Claude Code: notas, achados com arquivo e linha, reconciliação entre execuções e o código rodando em container | TypeScript · SQLite/Drizzle · Zod · Docker · Next.js |
-| [**familia_em_ritmo**](https://github.com/wenderu00/familia_em_ritmo) | API para organizar a rotina das crianças, em camadas, com um DTO por caso de uso e app em Flutter | Java 17 · Spring Boot · JPA · OpenAPI |
+### 📝 Requisito: [requisitos-pipeline](https://github.com/wenderu00/requisitos-pipeline)
 
-### Agentes e ferramentas
+Transforma texto livre (transcript de reunião, e-mail, notas) em user stories, casos de uso,
+regras de negócio e RNFs versionados como YAML. São 7 subagentes, e cada cartão passa por
+um auditor de qualidade e por hooks que validam contra JSON Schema antes de gravar.
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**requisitos-pipeline**](https://github.com/wenderu00/requisitos-pipeline) | 7 subagentes transformam texto livre em user stories, casos de uso, regras de negócio e RNFs, com auditoria de qualidade e validação por schema | Claude Code · JSON Schema · Node |
-| [**padrao-digital-pe**](https://github.com/wenderu00/padrao-digital-pe) | Gera páginas Next.js no Design System do Governo de Pernambuco e reprova componente inventado antes de entregar | Claude Code · Next.js · evals |
+`Claude Code` · `JSON Schema` · `Node`
 
-### Front e jogos
+### 🧪 Teste: [bdd-e2e-tester](https://github.com/wenderu00/bdd-e2e-tester)
 
-| Projeto | O que é | Demo |
-|---|---|---|
-| [**the-galadur**](https://github.com/wenderu00/the-galadur) | Jogo incremental de estratégia com engine em TypeScript puro, separada da UI e testada (Vitest + Playwright) | [Jogar](https://wenderu00.github.io/the-galadur/) |
-| [**XPomodoro**](https://github.com/wenderu00/XPomodoro) | Pomodoro com o ciclo de feedback do Extreme Programming, em camadas, com casos de uso e porta de repositório | [Usar](https://wenderu00.github.io/XPomodoro/) |
+Pega os cartões do requisitos-pipeline e gera a camada de testes e2e: Gherkin, Page Objects
+e steps do Playwright. Funciona antes de o sistema existir: todo seletor desconhecido vira
+uma pendência explícita (`TODO_*`), nunca um palpite sobre um DOM que não existe.
+
+`Claude Code` · `Playwright` · `BDD`
+
+### 🖥️ Interface: [padrao-digital-pe](https://github.com/wenderu00/padrao-digital-pe)
+
+Gera páginas Next.js no Design System oficial do Governo de Pernambuco. Um orquestrador
+escolhe o pattern de página, um especialista implementa e um validador **reprova componente
+ou prop inventados**, conferindo a documentação e a versão instalada.
+
+`Claude Code` · `Next.js` · `evals`
+
+### 🔍 Auditoria: [mwdx](https://github.com/wenderu00/mwdx)
+
+Audita dezenas de repositórios e dá nota em higiene, arquitetura e portfólio. Cada achado
+aponta para arquivo e linha, e as execuções seguintes dizem se ele foi resolvido, persiste
+ou regrediu. O código roda num container descartável, e a saída dos agentes é validada
+com os mesmos schemas do banco.
+
+`TypeScript` · `Zod` · `SQLite/Drizzle` · `Docker`
+
+### 🎬 Além do código: [estudio-video](https://github.com/wenderu00/estudio-video)
+
+<img src="https://raw.githubusercontent.com/wenderu00/estudio-video/main/docs/demo.gif" width="180" align="right" alt="Trecho de um Shorts gerado pelo estudio-video">
+
+O mesmo jeito de orquestrar agentes, aplicado a vídeo. Uma sequência de imagens vira
+um vídeo narrado para o YouTube e um Shorts, com roteiro, narração neural, trilha
+composta por código e motion design. Uma gravação bruta vira um vídeo cortado e legendado.
+Um revisor de quadros confere folhas de contato e aponta problemas até não sobrar nenhum.
+
+`Claude Code` · `Remotion` · `Python` · `ffmpeg`
+
+<br clear="right">
+
+---
+
+**Aberto a vagas de engenharia de IA / agentes.**
+📫 [marcio.wendell.contact@gmail.com](mailto:marcio.wendell.contact@gmail.com)
