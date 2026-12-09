@@ -1,10 +1,26 @@
 ## Olá, sou o Márcio 👋
 
-Construo **agentes de IA que automatizam o ciclo de software**: do requisito ao teste,
-da interface à auditoria do código. Cada projeto abaixo é um pipeline de subagentes do
-Claude Code que confere o próprio trabalho antes de entregar, com schema, auditor e evidência.
+Sou **desenvolvedor full-stack AI-first**: construo sistemas web de ponta a ponta, do Next.js
+à infraestrutura, com agentes de IA no centro do processo e testes, schemas e revisores
+conferindo o que eles entregam. Hoje atuo na JOIN Tecnologia, em sistemas da Secretaria da
+Mulher de Pernambuco.
 
-Estudo Sistemas de Informação no CIn/UFPE, em Recife.
+Estudo Sistemas de Informação no CIn/UFPE, em Recife, com conclusão prevista para 2027.
+
+### 🧱 Plataforma: [@mw/ui](https://mwds.marciowendell.com.br/) e [todos os projetos](https://hub.marciowendell.com.br/)
+
+Meu design system (React, Tailwind CSS v4 e Radix UI, distribuído pelo registry do shadcn)
+e a VPS onde publico cada site no próprio subdomínio, com Docker, Caddy, imagens no GHCR e
+deploy por [workflows reutilizáveis](https://github.com/wenderu00/workflows). O hub monta
+sozinho a lista de projetos a partir da API do GitHub.
+
+`React` · `Tailwind CSS` · `Radix UI` · `Docker` · `GitHub Actions`
+
+### 🤖 Agentes no ciclo de software
+
+Cada projeto abaixo é um pipeline de subagentes do Claude Code que confere o próprio
+trabalho antes de entregar, com schema, auditor e evidência: do requisito ao teste, da
+interface à auditoria do código.
 
 ```mermaid
 flowchart LR
@@ -62,5 +78,5 @@ Um revisor de quadros confere folhas de contato e aponta problemas até não sob
 
 ---
 
-**Aberto a vagas de engenharia de IA / agentes.**
+**Aberto a vagas full-stack AI-first.**
 💼 [LinkedIn](https://www.linkedin.com/in/marcio-wendell/) · 📫 [marcio.wendell.contact@gmail.com](mailto:marcio.wendell.contact@gmail.com)
